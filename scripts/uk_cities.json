@@ -1,0 +1,456 @@
+[
+  {
+    "city": "Aberdeen",
+    "postcode": [
+      "AB10 6DN"
+    ]
+  },
+  {
+    "city": "Altrincham",
+    "postcode": [
+      "WA14 2PU"
+    ]
+  },
+  {
+    "city": "Andover",
+    "postcode": [
+      "SP10 1PB"
+    ]
+  },
+  {
+    "city": "Ayr",
+    "postcode": [
+      "KA7 1UB"
+    ]
+  },
+  {
+    "city": "Banbury",
+    "postcode": [
+      "OX16 0BW"
+    ]
+  },
+  {
+    "city": "Bath",
+    "postcode": [
+      "BA1 2FJ"
+    ]
+  },
+  {
+    "city": "Bedford",
+    "postcode": [
+      "MK40 1ZL"
+    ]
+  },
+  {
+    "city": "Belfast",
+    "postcode": [
+      "BT7  1JJ"
+    ]
+  },
+  {
+    "city": "Birmingham",
+    "postcode": [
+      "B3   2EW"
+    ]
+  },
+  {
+    "city": "Bournemouth",
+    "postcode": [
+      "BH1  1SA",
+      "BH2 5RR"
+    ]
+  },
+  {
+    "city": "Brentwood",
+    "postcode": [
+      "CM15 9GB"
+    ]
+  },
+  {
+    "city": "Brighton",
+    "postcode": [
+      "BN1  2NW"
+    ]
+  },
+  {
+    "city": "Bristol",
+    "postcode": [
+      "BS8 4BF",
+      "BS9 3UJ",
+      "BS8 1ES"
+    ]
+  },
+  {
+    "city": "Camberley",
+    "postcode": [
+      "GU15 3PQ"
+    ]
+  },
+  {
+    "city": "Cambridge",
+    "postcode": [
+      "CB2 1FD"
+    ]
+  },
+  {
+    "city": "Cardiff",
+    "postcode": [
+      "CF24 3DG"
+    ]
+  },
+  {
+    "city": "Chelmsford",
+    "postcode": [
+      "CM1 1TB"
+    ]
+  },
+  {
+    "city": "Cheltenham",
+    "postcode": [
+      "GL52 2LY"
+    ]
+  },
+  {
+    "city": "Chester",
+    "postcode": [
+      "CH1  2HR"
+    ]
+  },
+  {
+    "city": "Chippenham",
+    "postcode": [
+      "SN15 2AB"
+    ]
+  },
+  {
+    "city": "Chiswick",
+    "postcode": [
+      "W4 4HH"
+    ]
+  },
+  {
+    "city": "Colchester",
+    "postcode": [
+      "CO2  7NN"
+    ]
+  },
+  {
+    "city": "Coventry",
+    "postcode": [
+      "CV1 1ED"
+    ]
+  },
+  {
+    "city": "Croydon",
+    "postcode": [
+      "CR9 1DF"
+    ]
+  },
+  {
+    "city": "Didsbury, Manchester",
+    "postcode": [
+      "M20 6UG"
+    ]
+  },
+  {
+    "city": "Dundee",
+    "postcode": [
+      "DD1 4BG"
+    ]
+  },
+  {
+    "city": "Edinburgh",
+    "postcode": [
+      "EH1 1DD",
+      "EH10 4BF",
+      "EH2 4AT",
+      "EH7 4RR"
+    ]
+  },
+  {
+    "city": "Egham",
+    "postcode": [
+      "TW20 9HN"
+    ]
+  },
+  {
+    "city": "Epsom",
+    "postcode": [
+      "KT17 1HX"
+    ]
+  },
+  {
+    "city": "Farnborough",
+    "postcode": [
+      "GU14 6EW"
+    ]
+  },
+  {
+    "city": "Frimley",
+    "postcode": [
+      "GU16 7JQ"
+    ]
+  },
+  {
+    "city": "Glasgow",
+    "postcode": [
+      "G12  8QZ",
+      "G2   1QX",
+      "G3  6HB",
+      "G41 3JA"
+    ]
+  },
+  {
+    "city": "Gloucester",
+    "postcode": [
+      "GL1 1TA"
+    ]
+  },
+  {
+    "city": "Guildford",
+    "postcode": [
+      "GU1 2AG"
+    ]
+  },
+  {
+    "city": "Harlow",
+    "postcode": [
+      "CM20 2AG"
+    ]
+  },
+  {
+    "city": "Harrow",
+    "postcode": [
+      "HA1 2RH"
+    ]
+  },
+  {
+    "city": "Horsham",
+    "postcode": [
+      "RH12 1EH"
+    ]
+  },
+  {
+    "city": "Inverness",
+    "postcode": [
+      "IV1  1LD"
+    ]
+  },
+  {
+    "city": "Kingston Upon Thames",
+    "postcode": [
+      "KT1 1DN"
+    ]
+  },
+  {
+    "city": "Leamington Spa",
+    "postcode": [
+      "CV32 4RB"
+    ]
+  },
+  {
+    "city": "Leeds",
+    "postcode": [
+      "LS1  3AJ"
+    ]
+  },
+  {
+    "city": "Letchworth",
+    "postcode": [
+      "SG6  3BX"
+    ]
+  },
+  {
+    "city": "Liverpool",
+    "postcode": [
+      "L2 3PQ"
+    ]
+  },
+  {
+    "city": "London",
+    "postcode": [
+      "EC1V 9LT",
+      "NW3 6BT",
+      "SW10 0BB",
+      "SW1V 1BZ",
+      "SW1W 0RH",
+      "SW5 9FE",
+      "SW7 1EE",
+      "SW7 3SS",
+      "SW7 4UB",
+      "W11 3JE",
+      "W1F 9DB",
+      "W1J 7QE",
+      "W1T 1JY",
+      "W1H 1PJ",
+      "W2  1NS",
+      "WC2R 0DZ",
+      "W1F 8QB"
+    ]
+  },
+  {
+    "city": "Macclesfield",
+    "postcode": [
+      "SK11 7QJ"
+    ]
+  },
+  {
+    "city": "Maidenhead",
+    "postcode": [
+      "SL6 1JN"
+    ]
+  },
+  {
+    "city": "Manchester",
+    "postcode": [
+      "M14  5TD",
+      "M3 4EL",
+      "M1 2HX"
+    ]
+  },
+  {
+    "city": "Oxford",
+    "postcode": [
+      "OX2 7DL",
+      "OX3 9FN"
+    ]
+  },
+  {
+    "city": "Plymouth",
+    "postcode": [
+      "PL1 1SB"
+    ]
+  },
+  {
+    "city": "Portsmouth",
+    "postcode": [
+      "PO1 2SB"
+    ]
+  },
+  {
+    "city": "Preston",
+    "postcode": [
+      "PR1 2EF"
+    ]
+  },
+  {
+    "city": "Reading",
+    "postcode": [
+      "RG1  4QD"
+    ]
+  },
+  {
+    "city": "Ruislip",
+    "postcode": [
+      "HA4 8JN"
+    ]
+  },
+  {
+    "city": "Sheffield",
+    "postcode": [
+      "S1 4NR"
+    ]
+  },
+  {
+    "city": "Shrewsbury",
+    "postcode": [
+      "SY1 1HN"
+    ]
+  },
+  {
+    "city": "Southampton",
+    "postcode": [
+      "SO14 2BT"
+    ]
+  },
+  {
+    "city": "St Albans",
+    "postcode": [
+      "AL1  1DT"
+    ]
+  },
+  {
+    "city": "Stirling",
+    "postcode": [
+      "FK8 1BJ"
+    ]
+  },
+  {
+    "city": "Surbiton",
+    "postcode": [
+      "KT6 4JX"
+    ]
+  },
+  {
+    "city": "Sutton Coldfield",
+    "postcode": [
+      "B72 1AB"
+    ]
+  },
+  {
+    "city": "Swindon",
+    "postcode": [
+      "SN1 5BD"
+    ]
+  },
+  {
+    "city": "Taunton",
+    "postcode": [
+      "TA1 1TD"
+    ]
+  },
+  {
+    "city": "Watford",
+    "postcode": [
+      "WD24 4AS"
+    ]
+  },
+  {
+    "city": "Weybridge",
+    "postcode": [
+      "KT13 8NA"
+    ]
+  },
+  {
+    "city": "Wilmslow",
+    "postcode": [
+      "SK9  5AJ"
+    ]
+  },
+  {
+    "city": "Winchester",
+    "postcode": [
+      "SO23 9AT"
+    ]
+  },
+  {
+    "city": "Windsor",
+    "postcode": [
+      "SL4 3BB"
+    ]
+  },
+  {
+    "city": "Woking",
+    "postcode": [
+      "GU21 5AH"
+    ]
+  },
+  {
+    "city": "Wolverhampton",
+    "postcode": [
+      "WV1 3AP"
+    ]
+  },
+  {
+    "city": "Worcester",
+    "postcode": [
+      "WR1  2NT"
+    ]
+  },
+  {
+    "city": "York",
+    "postcode": [
+      "YO1  9RA"
+    ]
+  }
+]
